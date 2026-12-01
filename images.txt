@@ -24,6 +24,7 @@
 #vllm/vllm-openai:v0.20.0
 #vllm/vllm-openai:v0.21.0
 #vllm/vllm-openai:v0.28.0
+vllm/vllm-router:v0.1.17
 #--platform=linux/arm64 vllm/vllm-openai:v0.28.0
 #vllm/vllm-openai:v0.32.0
 #infantryman77/glm-47-flash-awq
@@ -82,4 +83,4 @@
 #ghcr.io/huggingface/text-embeddings-inference:cpu-1.8.3
 #ghcr.io/huggingface/text-embeddings-inference:89-1.9
 #ghcr.io/huggingface/text-embeddings-inference:hopper-1.9
-ghcr.io/huggingface/text-embeddings-inference:cpu-1.9.4
+#ghcr.io/huggingface/text-embeddings-inference:cpu-1.9.4
