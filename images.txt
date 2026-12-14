@@ -24,14 +24,14 @@
 #vllm/vllm-openai:v0.20.0
 #vllm/vllm-openai:v0.21.0
 #vllm/vllm-openai:v0.28.0
-vllm/vllm-router:v0.1.17
+#vllm/vllm-router:v0.1.17
 #--platform=linux/arm64 vllm/vllm-openai:v0.28.0
 #vllm/vllm-openai:v0.32.0
 #infantryman77/glm-47-flash-awq
 #ghcr.io/ggml-org/llama.cpp:server
 #ghcr.io/ggml-org/llama.cpp:server-cuda
 #ghcr.io/ggml-org/llama.cpp:light-cuda
-#ghcr.io/syv-ai/hyperqwen:latest
+ghcr.io/syv-ai/hyperqwen:latest
 #doccano/doccano:1.8
 #qdrant/qdrant:v1.12.1
 #michaelf34/infinity:0.0.51
