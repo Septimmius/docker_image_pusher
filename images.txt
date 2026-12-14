@@ -31,7 +31,8 @@
 #ghcr.io/ggml-org/llama.cpp:server
 #ghcr.io/ggml-org/llama.cpp:server-cuda
 #ghcr.io/ggml-org/llama.cpp:light-cuda
-ghcr.io/syv-ai/hyperqwen:latest
+#ghcr.io/syv-ai/hyperqwen:latest
+ghcr.io/syv-ai/hyperqwen-qwen4:latest
 #doccano/doccano:1.8
 #qdrant/qdrant:v1.12.1
 #michaelf34/infinity:0.0.51
